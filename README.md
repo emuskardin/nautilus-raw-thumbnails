@@ -12,7 +12,7 @@ Tested on Ubuntu 24.04, Ubuntu 26.04, and Fedora with Nautilus. Should work also
 ##  Installation
 
 ```bash
-# close the repo and move to the folder containing the scripts
+# clone the repo and move to the folder containing the scripts
 git clone https://github.com/emuskardin/nautilus-raw-thumbnails.git
 cd nautilus-raw-thumbnails
 
